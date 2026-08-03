@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Routes, Route, Link } from "react-router-dom";
-import.meta.env.VITE_TMDB_API_KEY
+
 import SearchBar from "./components/SearchBar";
 import MovieCard from "./components/MovieCard";
 
