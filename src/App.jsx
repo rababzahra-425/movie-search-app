@@ -35,7 +35,7 @@ function Home() {
       setMovies(data.results);
       setPage(1);
 
-    } catch (error) {
+    } catch {
 
       setError("Something went wrong.");
 
@@ -65,7 +65,7 @@ function Home() {
 
       setPage(nextPage);
 
-    } catch (error) {
+    } catch {
 
       setError("Could not load more movies.");
 
