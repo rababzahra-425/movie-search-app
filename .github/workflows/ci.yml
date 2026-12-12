@@ -1,4 +1,4 @@
-name: CI
+name: Step 6 CI update
 
 on:
   push:
